@@ -16,10 +16,10 @@ public class ExpenseCategory {
     @Column(name = "expense_cat_id", nullable = false)
     private Integer id;
 
-    @Column(name = "name")
+    @Column(name = "name" , nullable = false)
     private String name;
 
-    @OneToMany(mappedBy = "expenseCategory")
+    @OneToMany(mappedBy = "expenseCategory" , fetch = FetchType.LAZY)
     private List<Expens> expenses;
 
 

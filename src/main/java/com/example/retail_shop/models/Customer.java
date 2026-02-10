@@ -53,5 +53,8 @@ public class Customer {
     @OneToMany(mappedBy = "customer")
     private List<CustomerPayment> payments = new ArrayList<>();
 
+    @OneToMany(mappedBy = "customer")
+    private List<Loyalty> loyaltyList = new ArrayList<>();
+
 
 }

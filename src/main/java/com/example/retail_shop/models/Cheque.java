@@ -1,5 +1,6 @@
 package com.example.retail_shop.models;
 
+import com.example.retail_shop.enums.ChequeStatus;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
@@ -37,7 +38,7 @@ public class Cheque {
     @ColumnDefault("'PENDING'")
     @Enumerated(EnumType.STRING)
     @Column(name = "status")
-    private String status;
+    private ChequeStatus status;
 
     @ColumnDefault("CURRENT_TIMESTAMP")
     @Column(name = "created_at")

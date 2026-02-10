@@ -18,7 +18,7 @@ public class Loyalty {
     @Column(name = "loyalty_id", nullable = false)
     private Integer id;
 
-    @ManyToOne(fetch = FetchType.LAZY)
+    @ManyToOne(fetch = FetchType.LAZY,optional = false)
     @JoinColumn(name = "customer_id")
     private Customer customer;
 
@@ -26,7 +26,6 @@ public class Loyalty {
     @Column(name = "points", precision = 18, scale = 4)
     private BigDecimal points;
 
-    @ColumnDefault("CURRENT_TIMESTAMP")
     @Column(name = "last_updated")
     private Instant lastUpdated;
 

@@ -60,6 +60,9 @@ public class User {
     @OneToMany(mappedBy = "user")
     private List<Expens>  expenses;
 
+    @OneToMany(mappedBy = "user")
+    private List<Good> goods = new ArrayList<>();
+
 
 
 }

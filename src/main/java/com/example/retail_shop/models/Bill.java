@@ -1,5 +1,6 @@
 package com.example.retail_shop.models;
 
+import com.example.retail_shop.enums.BillStatus;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
@@ -38,7 +39,7 @@ public class Bill {
     @ColumnDefault("'PAID'")
     @Enumerated(EnumType.STRING)
     @Column(name = "status")
-    private String status;
+    private BillStatus status;
 
     @ColumnDefault("CURRENT_TIMESTAMP")
     @Column(name = "created_at")

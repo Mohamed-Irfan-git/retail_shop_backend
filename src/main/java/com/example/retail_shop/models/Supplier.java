@@ -6,6 +6,7 @@ import lombok.Setter;
 import org.hibernate.annotations.ColumnDefault;
 
 import java.time.Instant;
+import java.util.List;
 
 @Getter
 @Setter
@@ -37,8 +38,10 @@ public class Supplier {
     @Column(name = "email")
     private String email;
 
-    @ColumnDefault("CURRENT_TIMESTAMP")
-    @Column(name = "created_at")
+    @Column(name = "created_at", updatable = false, insertable = false)
     private Instant createdAt;
+
+    @OneToMany(mappedBy = "supplier", fetch = FetchType.LAZY)
+    private List<Good> goods;
 
 }

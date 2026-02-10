@@ -48,4 +48,8 @@ public class ProductBatch {
     @OneToMany(mappedBy = "productBatch")
     private List<BillItem> billItems = new ArrayList<>();
 
+
+    @OneToMany(mappedBy = "productBatch")
+    private List<GoodsItem> goodsItems = new ArrayList<>();
+
 }

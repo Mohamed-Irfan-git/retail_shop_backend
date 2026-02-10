@@ -19,9 +19,9 @@ public class Expens {
     @Column(name = "expense_id", nullable = false)
     private Integer id;
 
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "expense_cat_id")
-    private ExpenseCategory expenseCat;
+//    @ManyToOne(fetch = FetchType.LAZY)
+//    @JoinColumn(name = "expense_cat_id")
+//    private ExpenseCategory expenseCat;
 
     @Column(name = "amount", precision = 18, scale = 4)
     private BigDecimal amount;

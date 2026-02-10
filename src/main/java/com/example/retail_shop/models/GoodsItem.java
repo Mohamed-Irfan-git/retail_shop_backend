@@ -23,6 +23,14 @@ public class GoodsItem {
     @JoinColumn(name = "goods_no", nullable = false)
     private Good goodsNo;
 
+    @ManyToOne(fetch = FetchType.LAZY , optional = false)
+    @JoinColumn(name = "product_id" , nullable = false)
+    private Product product;
+
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "batch_id" , nullable = false)
+    private ProductBatch productBatch;
+
     @Column(name = "quantity", nullable = false, precision = 18, scale = 4)
     private BigDecimal quantity;
 

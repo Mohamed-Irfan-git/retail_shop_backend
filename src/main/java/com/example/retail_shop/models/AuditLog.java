@@ -1,5 +1,6 @@
 package com.example.retail_shop.models;
 
+import com.example.retail_shop.enums.AuditAction;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
@@ -22,7 +23,7 @@ public class AuditLog {
 
     @Enumerated(EnumType.STRING)
     @Column(name = "action", nullable = false)
-    private String action;
+    private AuditAction action;
 
     @Column(name = "table_name", length = 100)
     private String tableName;

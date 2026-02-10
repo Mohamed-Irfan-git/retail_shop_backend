@@ -69,4 +69,7 @@ public class Product {
     @OneToMany(mappedBy = "product")
     private List<BillItem>  billItems = new ArrayList<>();
 
+    @OneToMany(mappedBy = "product")
+    private List<GoodsItem> goodsItems = new ArrayList<>();
+
 }
